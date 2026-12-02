@@ -6,7 +6,7 @@ metadata:
     name: sqlserver-service
     app: database
 spec:
-  type: ClusterIP
+  type: LoadBalancer
   ports:
     - port: 1433
       targetPort: 1433
