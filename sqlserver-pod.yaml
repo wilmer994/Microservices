@@ -8,12 +8,12 @@ metadata:
 spec:
   containers:
     - name: mssql
-      image: mcr.microsoft.com/mssql/server
+      image: rapidfort/microsoft-sql-server-2019-ib
       ports:
       - containerPort : 1433
       env: 
       - name: ACCEPT_EULA
         value: "Y"
-      - name: SA_PASSWORD
-        value: "P4$$l3cf1r3"
+      - name: MSSQL_SA_PASSWORD
+        value: "P4$$l3cf1r3994"
 
