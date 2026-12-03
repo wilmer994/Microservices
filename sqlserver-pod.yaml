@@ -4,16 +4,16 @@ metadata:
   name: sqlserver-pod
   labels:
     app: microservicio-seguridad
-    name: mssql-pod
+    name: sqlserver-pod
 spec:
   containers:
     - name: mssql
-      image: rapidfort/microsoft-sql-server-2019-ib
+      image: mcr.microsoft.com/mssql/server
       ports:
       - containerPort : 1433
       env: 
       - name: ACCEPT_EULA
         value: "Y"
       - name: MSSQL_SA_PASSWORD
-        value: "P4$$l3cf1r3994"
+        value: "P4$$w0rd"
 

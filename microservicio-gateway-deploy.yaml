@@ -6,7 +6,7 @@ metadata:
     name: microservicio-gateway-deploy
     app: microservice
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: microservicio-gateway

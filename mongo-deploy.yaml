@@ -26,8 +26,8 @@ spec:
           - -c
           env:
           - name: MONGO_INITDB_ROOT_USERNAME
-            value: admin
+            value: wilmer994
           - name: MONGO_INITDB_ROOT_PASSWORD
-            value: P4$$l3cf1r3
+            value: P4$$w0rd
           ports:
           - containerPort: 27017

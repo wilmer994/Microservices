@@ -12,6 +12,6 @@ spec:
       targetPort: 1433
   selector:
     app: microservicio-seguridad
-    name: mssql-pod
+    name: sqlserver-pod
 
 
