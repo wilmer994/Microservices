@@ -13,5 +13,5 @@ spec:
         - containerPort: 80
       env:
         - name: ConnectionStrings__ConexionDB
-          value: Server=sqlserver-service;Database=Seguridad;User=sa;Password=P4$$w0rd 
+          value: Server=sqlserver-service;Database=Seguridad;User=sa;Password=P4$$w0rd994 
 

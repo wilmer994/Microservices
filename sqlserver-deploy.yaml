@@ -27,4 +27,4 @@ spec:
           - name: ACCEPT_EULA
             value: "Y"
           - name: MSSQL_SA_PASSWORD
-            value: "P4$$w0rd"
+            value: "P4$$w0rd994"
