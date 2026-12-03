@@ -12,19 +12,19 @@ spec:
       app: microservicio-seguridad
       name: sqlserver-pod
   template:
-  metadata:
-    name: sqlserver-pod
-    labels:
-      app: microservicio-seguridad
+    metadata:
       name: sqlserver-pod
-  spec:
-    containers:
-      - name: mssql
-        image: mcr.microsoft.com/mssql/server
-        ports:
-        - containerPort : 1433
-        env: 
-        - name: ACCEPT_EULA
-          value: "Y"
-        - name: MSSQL_SA_PASSWORD
-          value: "P4$$w0rd"
+      labels:
+        app: microservicio-seguridad
+        name: sqlserver-pod
+    spec:
+      containers:
+        - name: mssql
+          image: mcr.microsoft.com/mssql/server
+          ports:
+          - containerPort : 1433
+          env: 
+          - name: ACCEPT_EULA
+            value: "Y"
+          - name: MSSQL_SA_PASSWORD
+            value: "P4$$w0rd"
