@@ -9,9 +9,6 @@ spec:
   containers:
     - name: mongo
       image: mongo:8.3.17-noble
-      command: 
-      - /bin/bash
-      - -c
       env:
       - name: MONGO_INITDB_ROOT_USERNAME
         value: wilmer994
